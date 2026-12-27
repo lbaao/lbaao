@@ -1,1 +1,3 @@
+## I’m learning a bunch of useless things just to fill this up...
+# Destroy everything
 ![Alt Text](pisholecodezan.gif)
